@@ -1,0 +1,3 @@
+- [Master Contact, Spaces, & Donor Spreadsheet](https://docs.google.com/spreadsheets/d/1cO4vRogh3-ytbwRA2goaQtrQE3WPVdRRzaHjP-94elU/edit#gid=0)
+- [Civic Hack Night Donor Partner Prospectus](https://docs.google.com/document/d/1jB7Z4Bh0JBRjv8i-G5ACvrSt9f0sGqXe5C8_DofYsTc/edit)
+- [Potential Sponsors Contact Sheet](https://docs.google.com/document/d/1pAsvnfr_6t6vkTax5NPfv6os8ZNLf_p4DzAVCT4YQrE/edit)
