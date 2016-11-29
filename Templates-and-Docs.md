@@ -1,0 +1,1 @@
+- [MOU or Basic Sponsorship/partnership agreement](https://docs.google.com/document/d/1lr7DO2c6Y-32HndZSyOr9khttJq9pbNf_pPNZkJlSrY/edit)
