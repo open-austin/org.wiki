@@ -1,0 +1,1 @@
+Page contains info about events.
