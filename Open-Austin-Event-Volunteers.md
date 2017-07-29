@@ -1,0 +1,23 @@
+## [Open Austin Event Volunteer Sheet](https://docs.google.com/spreadsheets/d/1gllUNFMW73nLcl13vZLQtiLX9hpwIJMON0LY6Qjp1SQ/edit?usp=sharing)
+Open Austin is a volunteer run organization that needs the help of members and attendees to be successful. View our [Event Volunteer Google Sheet](https://docs.google.com/spreadsheets/d/1gllUNFMW73nLcl13vZLQtiLX9hpwIJMON0LY6Qjp1SQ/edit?usp=sharing) and input your name and email in a role that you're interested in filling. 
+
+If you have any questions feel free to post in [#Iced-Coffee](https://open-austin.slack.com/messages/C0GKYM1PG/search/) on slack, open an issue with a question in this[Iced-coffee repo](https://github.com/open-austin/iced-coffee/issues), shoot an email to info@open-austin.org or ping @Victoria_ODell in Slack.
+
+## Open Austin Event Volunteer Positions 
+The following roles need to be filled for our various upcoming events. Descriptions of each role comeing soon.   
+
+| Library Meetup  | Civic Hack Night | Civic Hack Saturday
+| --- | --- | --- |
+| Create Agenda & Slides | Create Agenda & Slides | Setup
+| Setup| Order food| Close-Up
+| Emcee | Food delivery | Greeter
+| Close-up | Setup | Count Attendance
+| Greeter | Emcee |
+| Count Attendance | Close-up |
+| | Follow up on new Project Ideas |
+| | Follow up on new Repos |
+| | Tech Mentor |
+| | Civic Hack 101 Presentation |
+| | Bring Swag / Supplies |
+| | Greeter |
+| | Count Attendance |
