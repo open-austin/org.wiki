@@ -9,7 +9,7 @@ The following roles need to be filled for our various upcoming events. Descripti
 | Library Meetup  | Civic Hack Night | Civic Hack Saturday
 | --- | --- | --- |
 | Create Agenda & Slides | Create Agenda & Slides | Setup
-| Setup| Order food| Close-Up
+| [Setup](https://docs.google.com/document/d/1OolWHSbQTSmtAjtCTpE9Qiqcjbv0iuQIZf1zwhrhzD0/edit?usp=sharing)| Order food| Close-Up
 | Emcee | Food delivery | Greeter
 | Close-up | Setup | Count Attendance
 | Greeter | Emcee |
