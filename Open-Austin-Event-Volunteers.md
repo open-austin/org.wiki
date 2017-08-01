@@ -1,5 +1,5 @@
 ## Open Austin Event Volunteer Sheet
-**👉🏼 [Sign Up to Help At Our Next Event Here](https://github.com/open-austin/iced-coffee/wiki/Open-Austin-Event-Volunteers)**
+**👉🏼 [Sign Up to Help At Our Next Event Here](https://docs.google.com/spreadsheets/d/1gllUNFMW73nLcl13vZLQtiLX9hpwIJMON0LY6Qjp1SQ/edit?usp=sharing)**
 
 Open Austin is a volunteer run organization that needs the help of members and attendees to be successful. View our [Event Volunteer Google Sheet](https://docs.google.com/spreadsheets/d/1gllUNFMW73nLcl13vZLQtiLX9hpwIJMON0LY6Qjp1SQ/edit?usp=sharing) and input your name and email in a role that you're interested in filling. 
 
