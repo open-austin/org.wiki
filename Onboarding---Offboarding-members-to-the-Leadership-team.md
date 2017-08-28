@@ -1,9 +1,19 @@
-# Open Austin - Leadership
 ## Onboarding
-As members join the leadership team they need to be given admin access to the different services.
+As members join the leadership team they need to be given admin access to our different services.
 
 ## Offboarding
 As members leave the leadership their admin access needs to be removed from different services.
+
+## Onboarding Steps
+
+* set up with info@open-austin.org email
+* invite to #icedcoffee Slack channel
+* add to [@leadership slack user group](https://open-austin.slack.com/admin#user_groups)
+* access to open austin google drive
+* access to lastpass
+* add to github org
+* access to google calendar
+* link to core team roles
 
 # Accounts
 ## Services
@@ -11,6 +21,7 @@ As members leave the leadership their admin access needs to be removed from diff
 * [Google Drive](https://drive.google.com/drive/u/2/folders/0B97nUTnOgQTBZ3FqTkJEWTM0a0E)
 * [Meetup](https://www.meetup.com/Open-Austin/members/?op=leaders)
 * [Slack](https://open-austin.slack.com/account/team)
+* [LastPass](http://lastpass.com)
 
 ## Email List
-@mateoclarke Need instructions to add/remove people from email list.
+@mateo Need instructions to add/remove people from email list.
