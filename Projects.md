@@ -6,6 +6,7 @@
 - Respond to all comments from project teams
 - Check in with a few less active teams, see what help they need
 - Check in with iced-coffee project leads, see what help they need
+- Update [the calendar](https://calendar.google.com/calendar/render?cid=openaustin%40gmail.com) with project-related events
 - Check that labels are applied appropriately to project ideas (e.g. remove "status: new" label from older issues)
 
 ### Monthly
