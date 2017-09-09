@@ -5,6 +5,7 @@
 ### Weekly
 - Respond to all comments from project teams
 - Check in with a few less active teams, see what help they need
+- Check in with iced-coffee project leads, see what help they need
 - Check that labels are applied appropriately to project ideas (e.g. remove "status: new" label from older issues)
 
 ### Monthly
