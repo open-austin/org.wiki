@@ -1,3 +1,7 @@
+## Planning events
+- [Schedule for events this year](https://github.com/open-austin/iced-coffee/issues/200)
+- [Speakers for CTNs](https://github.com/open-austin/iced-coffee/issues/201)
+
 ## Open Austin Event Volunteer Sheet
 **👉🏼 [Sign Up to Help At Our Next Event Here](https://docs.google.com/spreadsheets/d/1gllUNFMW73nLcl13vZLQtiLX9hpwIJMON0LY6Qjp1SQ/edit?usp=sharing)**
 
