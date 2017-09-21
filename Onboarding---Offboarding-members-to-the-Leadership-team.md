@@ -6,12 +6,12 @@ As members leave the leadership their admin access needs to be removed from diff
 
 ## Onboarding Steps
 
-* set up with info@open-austin.org email
+* set up with [email](https://github.com/open-austin/server-configs/blob/master/email/virtual)
 * invite to #icedcoffee Slack channel
 * add to [@leadership slack user group](https://open-austin.slack.com/admin#user_groups)
 * access to open austin google drive
 * access to lastpass
-* add to github org
+* add to github org admin group
 * access to google calendar
 * link to core team roles
 
