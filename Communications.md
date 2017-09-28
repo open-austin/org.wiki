@@ -11,6 +11,7 @@ View [current communication related task ](https://github.com/open-austin/iced-c
 ### Monthly
 - Schedule, draft, and send 2 emails out from Open Austin
 - Find blog contributions
+- Work with membership to update the mailing list
 
 
 ***
