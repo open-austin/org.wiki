@@ -1,4 +1,4 @@
-## Communication Task 
+## Task 
 View [current communication related task ](https://github.com/open-austin/iced-coffee/issues?q=is%3Aopen+is%3Aissue+label%3Acomms) in our repo. 
 
 ### Daily
