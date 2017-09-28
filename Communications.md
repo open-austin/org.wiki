@@ -12,7 +12,6 @@ Open Austin is all over the web.
 - [Newsletter Archive](http://us13.campaign-archive2.com/home/?u=547ae2a731650fd3ae639ab7d&id=e7262c9d31)
 - [How to create the newsletter](https://docs.google.com/document/d/1RwS80FUyCNofQAk7Z7s-Uz9zS5VByr-f40BSW0NbtdE/edit?usp=sharing)
 - [Newsletter content planning](https://docs.google.com/document/d/1E1QGjLEWObfBsTN6IXt1eNu6Dggmm_4W6emLbhllAFQ/edit?usp=sharing)
-- [Newsletter content planning](https://docs.google.com/document/d/1E1QGjLEWObfBsTN6IXt1eNu6Dggmm_4W6emLbhllAFQ/edit?usp=sharing)
 
 
 If you have any questions feel free to post in [#comms-team](https://open-austin.slack.com/messages/C069VT41W/team/U4CS67DPA/) or [#Iced-Coffee](https://open-austin.slack.com/messages/C0GKYM1PG/search/) on slack, open an issue with a question in this [Iced-coffee repo](https://github.com/open-austin/iced-coffee/issues), shoot an email to info@open-austin.org or ping @Victoria_ODell in Slack.
