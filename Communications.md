@@ -1,3 +1,18 @@
+## Communication Task 
+View [current communication related task ](https://github.com/open-austin/iced-coffee/issues?q=is%3Aopen+is%3Aissue+label%3Acomms) in our repo. 
+
+### Daily
+- Respond to messages that come in via social 
+
+### Weekly
+- Schedule post to social. Particularly Twitter and Facebook
+
+
+### Monthly
+- Schedule, draft, and send 2 emails out from Open Austin
+- Find blog contributions
+
+
 ## Online Presence
 Open Austin is all over the web. 
 - [Twitter](https://twitter.com/openaustin)
@@ -6,6 +21,7 @@ Open Austin is all over the web.
 - [LinkedIn](https://www.linkedin.com/company/24999968/)
 - [Youtube](https://www.youtube.com/channel/UCSDcLeHsq8k-WLaJaRQHh4w)
 - [Data.World](https://data.world/openaustin)
+- [Medium](https://medium.com/open-austin)
 
 
 ## Open Austin Newsletter 
