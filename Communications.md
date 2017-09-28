@@ -13,6 +13,8 @@ View [current communication related task ](https://github.com/open-austin/iced-c
 - Find blog contributions
 
 
+***
+
 ## Online Presence
 Open Austin is all over the web. 
 - [Twitter](https://twitter.com/openaustin)
@@ -23,6 +25,8 @@ Open Austin is all over the web.
 - [Data.World](https://data.world/openaustin)
 - [Medium](https://medium.com/open-austin)
 
+
+***
 
 ## Open Austin Newsletter 
 - [Newsletter Archive](http://us13.campaign-archive2.com/home/?u=547ae2a731650fd3ae639ab7d&id=e7262c9d31)
