@@ -28,3 +28,14 @@ The following roles need to be filled for our various upcoming events. Descripti
 | | Bring Swag / Supplies |
 | | Greeter |
 | | Count Attendance |
+
+## Booking Venues Procedure
+
+1. map out events for the next quarter in advanced on issue: 200
+2. create proposal doc
+3. send dates to partners
+* Galvanize
+* Conde Naste
+* New Knowledge
+* Tech Space
+* Impact Hub
