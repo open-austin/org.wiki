@@ -3,6 +3,7 @@ The Projects Team Lead position is responsible for keeping tabs on the community
 ## Tasks
 ### Daily
 - Respond to urgent requests & questions from project teams
+- Always be alert to opportunities outside of Open Austin that might benefit a team
 
 ### Weekly
 - Respond to all comments from project teams
