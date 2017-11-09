@@ -18,7 +18,7 @@ The following roles need to be filled for our various upcoming events. Descripti
 | --- | --- | --- |
 | Create Agenda & Slides | Create Agenda & Slides | Setup
 | [Setup](https://docs.google.com/document/d/1OolWHSbQTSmtAjtCTpE9Qiqcjbv0iuQIZf1zwhrhzD0/edit?usp=sharing)| Order food| Close-Up
-| Emcee | Food delivery | Greeter
+| Emcee | [Food delivery](https://docs.google.com/document/d/1saUyJm3mIlE-XWln7PpXytnhVKL2YoMnrpARbIzAgBo/edit?usp=sharing) | Greeter
 | Close-up | [Setup](https://docs.google.com/document/d/1urdipD0stEhoGrgq1XzAnfiyhEPCZJDw2g4b1a20uOA/edit?usp=sharing) | Count Attendance
 | Greeter | Emcee |
 | Count Attendance | Close-up |
