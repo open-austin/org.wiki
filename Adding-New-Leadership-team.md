@@ -1,11 +1,12 @@
-## Interested in Joining Leadership
+## Joining Leadership - Getting Started
 Open Austin is a leaderful organization that wishes to provide opportunities to dedicated community members.
 
 * [View Current Open Austin Team Structure & Roles](https://docs.google.com/document/d/1ZttiaxdbsUn2WwcZsJl0r8KYKIFVcpHs87TFh-FRRIU/edit?usp=sharing)
 * [Browse Open Austin Role Descriptions](https://docs.google.com/document/d/1kbS0wJj9o_Xr5yKBJ2oF9_wAPscZ2gksnOyMMuqVHk4/edit?usp=sharing)
 * All interested people who would like to join the leadership team should fill out the [Core Team Application Survey](https://openaustin.typeform.com/to/zyE0a4). 
 * You should get a follow-up message from the core team within a week. If you don't receive a message say hey in #iced-coffee on slack so we can be sure to get you sorted. 
-
+* Meet with the Brigade Captain to discuss involvement, role, and commitment. 
+* Get voted in at the next leadership meeting.
 
 
 ## Onboarding Leadership 
