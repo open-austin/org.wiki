@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Donors and Sponsors]]
-* [[Onboarding and Offboarding members to the Leadership team]]
+* [[Adding New Leadership]]
 * [[Team Roles and Responsibilities]]
   * [[Communications]]
   * [[Events]]
