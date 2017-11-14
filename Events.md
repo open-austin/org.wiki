@@ -17,7 +17,7 @@ The following roles need to be filled for our various upcoming events. Descripti
 | Library Meetup  | Civic Hack Night | Civic Hack Saturday
 | --- | --- | --- |
 | Create Agenda & Slides | Create Agenda & Slides | Setup
-| [Setup](https://docs.google.com/document/d/1OolWHSbQTSmtAjtCTpE9Qiqcjbv0iuQIZf1zwhrhzD0/edit?usp=sharing)| Order food| Close-Up
+| [Setup](https://docs.google.com/document/d/1OolWHSbQTSmtAjtCTpE9Qiqcjbv0iuQIZf1zwhrhzD0/edit?usp=sharing)| [Order food](https://docs.google.com/document/d/1DcoIo6uZDSv9KwizfTzv9mONL-_p-D9CQAGvdYc9V5k/edit?usp=sharing)| Close-Up
 | Emcee | [Food delivery](https://docs.google.com/document/d/1saUyJm3mIlE-XWln7PpXytnhVKL2YoMnrpARbIzAgBo/edit?usp=sharing) | Greeter
 | Close-up | [Setup](https://docs.google.com/document/d/1urdipD0stEhoGrgq1XzAnfiyhEPCZJDw2g4b1a20uOA/edit?usp=sharing) | Count Attendance
 | Greeter | Emcee |
@@ -36,7 +36,7 @@ The following roles need to be filled for our various upcoming events. Descripti
 2. create proposal doc
 3. send dates to partners
 * Galvanize
-* Conde Naste
+* Conde Nast
 * New Knowledge
 * Tech Space
 * Impact Hub
