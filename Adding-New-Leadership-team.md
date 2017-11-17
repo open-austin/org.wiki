@@ -30,4 +30,8 @@ As members leave the leadership their admin access needs to be removed from the 
 
 
 ## Updating the Email List
-@mateo Need instructions to add/remove people from email list.
+Email forwarding is managed within a private server-config repo:
+https://github.com/open-austin/server-configs/
+
+Specifically, you can edit this file to add or remove email addresses:
+https://github.com/open-austin/server-configs/blob/master/email/virtual
