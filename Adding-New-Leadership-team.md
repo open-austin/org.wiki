@@ -16,13 +16,14 @@ As members join the leadership team they need to be given admin access to our di
 > - [ ] set up with [email](https://github.com/open-austin/server-configs/blob/master/email/virtual)
 > - [ ] invite to #icedcoffee Slack channel
 > - [ ] add to [@leadership slack user group](https://open-austin.slack.com/admin#user_groups)
-> - [ ] access to open austin google drive
-> - [ ] access to lastpass
-> - [ ] add to github org admin group
+> - [ ] access to [Open Austin Google Drive](https://drive.google.com/drive/u/2/folders/0B97nUTnOgQTBZ3FqTkJEWTM0a0E)
+> - [ ] access to [LastPass](http://lastpass.com)
+> - [ ] add to [Github admin group](https://github.com/orgs/open-austin/people?utf8=✓&query=%20role%3Aowner)
 > - [ ] access to google calendar
 > - [ ] link to core team roles
 > - [ ] get them an Open Austin t-shirt
 > - [ ] ensure their github and slack profiles are filled out
+> - [ ] Add to [Meetup Core Team](https://www.meetup.com/Open-Austin/members/?op=leaders)
 
 
 ## Offboarding Leadership 
