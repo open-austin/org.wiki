@@ -36,3 +36,5 @@ https://github.com/open-austin/server-configs/
 
 Specifically, you can edit this file to add or remove email addresses:
 https://github.com/open-austin/server-configs/blob/master/email/virtual
+
+Once you're done editing the file, contact Chip, (chip@unicom.com) to push the changes live.
