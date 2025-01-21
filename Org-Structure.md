@@ -1,4 +1,8 @@
 # Board
 
-*   Liani Lye (Staff Executive Director)
-*   Aslan French
+- Liani Lye (Staff Executive Director)
+  - liani@open-austin.org
+- Aslan French
+  - aslan@open-austin.org
+- Paul Vonder Haar
+  - xxx
