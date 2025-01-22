@@ -5,4 +5,4 @@
 - Aslan French
   - aslan@open-austin.org
 - Paul Vonder Haar
-  - xxx
+  - paul@open-austin.org
