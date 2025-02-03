@@ -1,6 +1,6 @@
 # Austin Public Library- Room Reservations
 
-*   Team Lead/s - contact info
+*   Team Lead/s - Liani Lye
 *   Mario Jimenez - Developer
 *   Mark Malstrom - Developer
 *   Julie Coleman- Product Manager
