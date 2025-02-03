@@ -1,8 +1,11 @@
-# Team Name
+# Austin Public Library- Room Reservations
 
 *   Team Lead/s - contact info
-*   Team members - role
-*   Team members - role
+*   Mario Jimenez - Developer
+*   Mark Malstrom - Developer
+*   Julie Coleman- Product Manager
+*   Jerri Zhang- Designer
+*
 
 
 # Inactive Teams
