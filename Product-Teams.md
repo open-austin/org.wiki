@@ -5,7 +5,7 @@
 *   Mark Malstrom - Developer
 *   Julie Coleman- Product Manager
 *   Jerri Zhang- Designer
-*
+*   Nate Bornstein- Developer
 
 
 # Inactive Teams
