@@ -7,7 +7,7 @@
 *   Nate Bornstein- Developer
 
 # Landlord Mapper
-- Project Champion: {{name}} - {{public contact info}}
+- Project Champion: Kevin Ouyang - kevinouyang1998@hotmail.com
 
 
 # Inactive Teams
