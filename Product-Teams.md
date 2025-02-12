@@ -8,7 +8,7 @@
 
 # Landlord Mapper
 - Project Champion: Kevin Ouyang - kevinouyang1998@hotmail.com
-
+- Salih Horozovic - Developer
 
 # Inactive Teams
 - Teams that have completed their work, or on hiatus
