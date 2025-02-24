@@ -11,5 +11,5 @@
 - Salih Horozovic - Developer
 
 # Inactive Teams
-- Teams that have completed their work, or on hiatus
-- [Please give the team name and link it like this to the git repo]()
+Teams that have completed their work, or on hiatus
+- [Indigent Defense Stats](https://github.com/open-austin/indigent-defense-stats): hiatus
