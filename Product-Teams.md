@@ -14,6 +14,9 @@
 # OneBus
 - Project Champion: Martin Liu - xxx
 
+# [National Police Data Coalition](https://github.com/National-Police-Data-Coalition)
+- Project Champion: Darrell Malone - xxx
+
 # Inactive Teams
 Teams that have completed their work, or on hiatus
 - [Indigent Defense Stats](https://github.com/open-austin/indigent-defense-stats): hiatus
