@@ -15,7 +15,7 @@
 - Project Champion: Martin Liu - xxx
 
 # [National Police Data Coalition](https://github.com/National-Police-Data-Coalition)
-- Project Champion: Darrell Malone - xxx
+- Project Champion: [Darrell Malone](https://www.instagram.com/darrellkmalone/)
 
 # Inactive Teams
 Teams that have completed their work, or on hiatus
