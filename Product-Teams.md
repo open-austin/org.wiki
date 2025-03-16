@@ -1,8 +1,7 @@
 # Austin Public Library- Room Reservations
-*   Project Champion: Liani Lye - liani@open-austin.org
+*   Project Champion: Julie Coleman - xxxx
 *   Mario Jimenez - Developer
 *   Mark Malstrom - Developer
-*   Julie Coleman- Product Manager
 *   Jerri Zhang- Designer
 *   Nate Bornstein- Developer
 
