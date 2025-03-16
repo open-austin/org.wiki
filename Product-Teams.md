@@ -12,7 +12,7 @@
 - Tyler Lofgren - Developer
 
 # OneBus
-- Project Champion: Martin Liu - xxx
+- Project Champion: Martin Liu - martincodesthings@gmail.com
 
 # [National Police Data Coalition](https://github.com/National-Police-Data-Coalition)
 - Project Champion: [Darrell Malone](https://www.instagram.com/darrellkmalone/)
