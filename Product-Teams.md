@@ -5,7 +5,7 @@
 ## Stack
 - {{design and technical stack info}}
 ## Team
-*   Project Champion: Julie Coleman - xxxx
+*   Project Champion: Julie Coleman - julielaursen1@gmail.com
 *   Mario Jimenez - Developer
 *   Mark Malstrom - Developer
 *   Jerri Zhang- Designer
