@@ -49,13 +49,19 @@
 - {{design and technical stack info}}
 
 ## Subteam A: Asking Questions
-*   Project Champion: Julie Coleman - julielaursen1@gmail.com
-*   Mario Jimenez - Developer
-*   Mark Malstrom - Developer
-*   Jerri Zhang- Designer
-*   Nate Bornstein- Developer
+*   Liani Lye
+*   Josue Guillen
+*   Mustansir Ali
+*   Salih Horovic
+*   Umberto Fasci
 
 ## Subteam B: Answering Questions
+*   Christine Tran
+*   Eric Kylberg
+*   Hari Naranayan
+*   Jason Kluge
+*   Paul Vonder Haar
+*   Takayuki Suzuki
 
 # <ins>Inactive Teams</ins>
 Teams that have completed their work, or on hiatus
