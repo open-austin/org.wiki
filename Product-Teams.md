@@ -40,7 +40,7 @@
 ## Team
 - Project Champion: [Darrell Malone](https://www.instagram.com/darrellkmalone/)
 
-# Open Austin Data Research Hub
+# <ins> Open Austin Data Research Hub </ins>
 
 alkdfjasdf;
 
