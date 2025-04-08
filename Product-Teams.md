@@ -22,7 +22,7 @@
 - Salih Horozovic - Developer
 - Tyler Lofgren - Developer
 
-# </ins> OneBus </ins>
+# <ins> OneBus </ins>
 
 - [repo link](xxx)
 - [public demo](xxx)
