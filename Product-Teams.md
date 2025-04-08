@@ -1,4 +1,4 @@
-# Austin Public Library- Room Reservations
+# <ins> Austin Public Library- Room Reservations </ins>
 - [repo link](xxx)
 - [public demo](xxx)
 - [onboarding docs](xxx)
@@ -11,7 +11,7 @@
 *   Jerri Zhang- Designer
 *   Nate Bornstein- Developer
 
-# Landlord Mapper
+# <ins> Landlord Mapper </ins>
 - [repo link](xxx)
 - [public demo](xxx)
 - [onboarding docs](xxx)
@@ -22,7 +22,7 @@
 - Salih Horozovic - Developer
 - Tyler Lofgren - Developer
 
-# OneBus
+# </ins> OneBus </ins>
 - [repo link](xxx)
 - [public demo](xxx)
 - [onboarding docs](xxx)
@@ -31,7 +31,7 @@
 ## Team
 - Project Champion: Martin Liu - martincodesthings@gmail.com
 
-# [National Police Data Coalition](https://github.com/National-Police-Data-Coalition)
+# <ins> [National Police Data Coalition](https://github.com/National-Police-Data-Coalition) </ins>
 - [repo link](xxx)
 - [public demo](xxx)
 - [onboarding docs](xxx)
@@ -41,8 +41,20 @@
 - Project Champion: [Darrell Malone](https://www.instagram.com/darrellkmalone/)
 
 # <ins> Open Austin Data Research Hub </ins>
+- [public demo](https://docs.google.com/spreadsheets/d/1Ru1CJPVEP7xJ4dYfgVUj2wPgoXDCHkLOFkV9OarFwjM/edit?gid=0#gid=0)
+- [onboarding docs](xxx)
 
-alkdfjasdf;
+## Stack
+- {{design and technical stack info}}
+
+## Subteam A: Asking Questions
+*   Project Champion: Julie Coleman - julielaursen1@gmail.com
+*   Mario Jimenez - Developer
+*   Mark Malstrom - Developer
+*   Jerri Zhang- Designer
+*   Nate Bornstein- Developer
+
+## Subteam B: Answering Questions
 
 # Inactive Teams
 Teams that have completed their work, or on hiatus
