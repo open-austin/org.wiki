@@ -22,7 +22,8 @@
 - Salih Horozovic - Developer
 - Tyler Lofgren - Developer
 
-# </ins> OneBus </ins>
+# </ins>OneBu </ins>
+
 - [repo link](xxx)
 - [public demo](xxx)
 - [onboarding docs](xxx)
@@ -31,7 +32,7 @@
 ## Team
 - Project Champion: Martin Liu - martincodesthings@gmail.com
 
-# <ins> [National Police Data Coalition](https://github.com/National-Police-Data-Coalition) </ins>
+# <ins>[National Police Data Coalition](https://github.com/National-Police-Data-Coalition)</ins>
 - [repo link](xxx)
 - [public demo](xxx)
 - [onboarding docs](xxx)
@@ -56,6 +57,6 @@
 
 ## Subteam B: Answering Questions
 
-# Inactive Teams
+# <ins>Inactive Teams</ins>
 Teams that have completed their work, or on hiatus
 - [Indigent Defense Stats](https://github.com/open-austin/indigent-defense-stats): hiatus
