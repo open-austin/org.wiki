@@ -3,12 +3,12 @@
 - [public demo](xxx)
 - [onboarding docs](xxx)
 ## Stack
-- Frontend Framework: React, Remix, TypeScript
-- Styling: Tailwind CSS, USWDS, Trustworks, Sass
+- Frontend Framework: React, React Router, TypeScript
+- Styling: Tailwind CSS, USWDS, Trustworks
 - Build tools: Vite, PostCSS
 - Linting and Formatting: ESLint, Prettier
 - Testing: vitest
-- Other: MapboxGL, Validator, Zod, NodeJS
+- Other: MapboxGL, Zod, NodeJS, Deno KV
 ## Team
 *   Project Champion: Julie Coleman - julielaursen1@gmail.com
 *   Mario Jimenez - Developer
