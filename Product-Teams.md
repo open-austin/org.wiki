@@ -24,6 +24,7 @@
 - {{design and technical stack info}}
 ## Team
 - Project Champion: Kevin Ouyang - kevinouyang1998@hotmail.com
+- Product Manager: Rachel Sweeney - rachelgsweeney@gmail.com
 - Salih Horozovic - Developer
 - Tyler Lofgren - Developer
 
