@@ -64,7 +64,6 @@
 ## Subteam B: Answering Questions
 *   Christine Tran
 *   Eric Kylberg
-*   Hari Naranayan
 *   Jason Kluge
 *   Paul Vonder Haar
 *   Takayuki Suzuki
