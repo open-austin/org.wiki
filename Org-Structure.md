@@ -1,10 +1,14 @@
 # Board
+- Lisa Chang (President)
+  - lisa@open-austin.org
+- Derek Hsu (Treasurer)
+  - derek@open-austin.org
+- Aslan French (Secretary)
+  - aslan@open-austin.org
+
+# Staff
 - Liani Lye (Staff Executive Director)
   - liani@open-austin.org
-- Aslan French
-  - aslan@open-austin.org
-- Paul Vonder Haar
-  - paul@open-austin.org
 
 # Core Team
 Core team members are volunteers who help build the general operational capacity of the org. 
