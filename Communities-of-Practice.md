@@ -1,4 +1,0 @@
-- [Design](https://github.com/open-austin/practice-designers), contact: Aslan French: aslan@open-austin.org
-- [Dev](https://github.com/open-austin/practice-devs), contact: 
-- [Data Nerds](https://github.com/open-austin/practice-data-nerds), contact: Paul Vonder Haar: paul@open-austin.org 
-- [Product Managers](https://github.com/open-austin/practice-product-mgmt), contact: Steve Harrison: steve@open-austin.org
