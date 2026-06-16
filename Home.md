@@ -1,5 +1,1 @@
-Welcome to the Open Austin wiki!
-
-You can see [important information about our organization here](./Org-Structure). 
-
-Have an idea for a project? [Please fill out this form](https://docs.google.com/forms/d/e/1FAIpQLScvbAd9T3nrqmjQjkohaO8Hq9MCP7Z_L8oNnGT1_MpfTwbbvw/viewform).  
+[We've moved our internal wiki documentation to Google Drive](https://drive.google.com/drive/folders/1z6nuxg18O6Dd4VBdzCpwNnplj_Y54CEo?usp=sharing). 
