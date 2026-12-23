@@ -7,25 +7,14 @@
 New to GitHub? That's completely fine. Many of our contributors start here. Work through each section in order, and reach out in Slack if you get stuck.</p>
 </blockquote>
 <hr>
-<h2>1. Create Your Contributor Profile on GitHub</h2>
-<p>Your contributor profile lets the Hub know who you are, what you're interested in, and what skills you bring. It also gives you a public record of your civic data work.</p>
+<h2>1. Fill Out the Volunteer Form</h2>
 
-### Step 1: Locate Issue Template
+The [volunteer form](https://forms.fillout.com/t/h5h3tnQKJPus) tells us who you are, what you're interested in, and what skills you bring. You don't need a GitHub account to fill it out. Choose "Data" when it asks which areas you'd like to get involved in.
 
-[Data Contributor Profile Issue Template](https://github.com/open-austin/practice-data-nerds/issues/new?template=contributor-profile.yaml)
+If you're not in our Slack yet, you'll get a link to join after you submit the form.
 
-### Step 2: Fill out Data Contributor Profile
+Then post in `#practice-data-nerds` and tag **@Beto Fasci** to say you've signed up.
 
-Use this chance to introduce yourself and let us know why you are interested in volunteering your data skills with Open Austin. Follow the prompts in the issue template to complete the Data Contributor Profile.
-
-### Step 3: Notify Us
-
-On `#practice-data-nerds` ping **@Beto Fasci** to let them know you have made a Data Contributor Profile.
-
-<blockquote>
-<p>[!NOTE]
-Once your issue is opened you're officially a Data Research Hub contributor. 🎉</p>
-</blockquote>
 <hr>
 <h2>2. Navigate and Keep Track of the Data Research Hub</h2>
 <h3>Where things live</h3>
@@ -72,7 +61,7 @@ Have a civic data question that isn't on the board yet? Post it in `#practice-da
 
 <blockquote>
 <p>[!NOTE]
-With an active contributor profile you may also be approached to take on a project depending on the scope of the Data Research Hub question and what you have detailed in your profile.</p>
+We may also approach you about a project that fits the skills and interests you shared in the volunteer form.</p>
 </blockquote>
 
 ---
